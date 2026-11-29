@@ -37,7 +37,7 @@ The desktop installers are not signed with a paid certificate yet, so your syste
 - **Windows:** if SmartScreen says "Windows protected your PC", choose **More info → Run anyway**.
 - **macOS:** right-click BearMail in Applications and choose **Open**.
 
-After that, desktop BearMail updates itself from this page.
+From version 0.1.3 on, desktop BearMail updates itself from this page. Install 0.1.2 by hand once.
 
 ## What you get
 
