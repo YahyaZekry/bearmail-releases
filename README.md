@@ -15,6 +15,17 @@
 
 ---
 
+## Testers wanted: Windows and macOS
+
+BearMail is made by one person, on Linux and Android. The Windows and macOS versions are built automatically, but **I don't own a Windows PC or a Mac, so nobody has properly tested them yet**. If you have one, 10 minutes of your time would help a lot:
+
+1. Install BearMail and add an account. A spare one is best.
+2. Read, search and send an email.
+3. Quit BearMail completely, open it again, and check that your mail is still there. This matters most from version 0.1.6 on, which encrypts your mail and keeps the key in Windows Credential Manager or the macOS Keychain.
+4. **[Tell me how it went](https://github.com/YahyaZekry/bearmail-releases/issues/new?title=Test%20report%3A%20&body=System%20(for%20example%20Windows%2011%20or%20macOS%2026%2C%20Intel%20or%20Apple%20Silicon)%3A%0ABearMail%20version%20(Settings%20%E2%86%92%20About)%3A%0AWhat%20worked%3A%0AWhat%20did%20not%3A%0A)**, even if everything worked. You need a free GitHub account. Reports are public, so leave out email addresses and private mail.
+
+When you sign in with Google, you may see "Google hasn't verified this app". That is expected for now: choose **Advanced**, then continue. You can also add Gmail as an IMAP account with an app password.
+
 ## Which file do I need?
 
 Open the [latest release](https://github.com/YahyaZekry/bearmail-releases/releases/latest) and pick the file for your device.
