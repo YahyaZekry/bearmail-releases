@@ -62,7 +62,16 @@ From version 0.1.3 on, desktop BearMail updates itself from this page. Install 0
 
 ## Privacy
 
-BearMail talks only to your mail provider. Messages, contacts and settings are stored in a local database on your device, and passwords are encrypted at rest. There is no BearMail account, analytics or cloud copy of your mail.
+Your mail travels directly between your device and your mail provider. Messages, contacts and settings are stored in a local database on your device, and passwords are encrypted at rest. From version 0.1.6 on, computers encrypt the whole database. There is no BearMail account, analytics or cloud copy of your mail.
+
+BearMail also uses a few other services:
+
+- **Instant Gmail alerts on Android** (your choice, from 0.1.6) use a small BearMail push server and Google's push service. They handle a signal that you have new mail, never the mail itself. Choose "On this phone only" to avoid them.
+- **Sender pictures** come from Gravatar and Google's site icon service.
+- **Update checks** go to GitHub.
+- **AI features** send text to the provider you set up, only when you use them.
+
+The [privacy policy](https://yahyazekry.github.io/bearmail-releases/privacy.html) has the details.
 
 ## Problems or ideas
 
